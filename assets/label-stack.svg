@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 34" width="800" height="34" role="img" aria-label="Stack">
+<defs><linearGradient id="hs" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8e7cff" stop-opacity="0.55"/><stop offset="0.35" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient></defs>
+<text x="2" y="23" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="19" font-weight="600" fill="#e8e8ee" letter-spacing="-0.2">Stack</text>
+<rect x="64" y="16" width="736" height="1.4" fill="url(#hs)"/>
+</svg>
