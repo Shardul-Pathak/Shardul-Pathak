@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Shardul Pathak — Full-stack engineer building LLM infrastructure and real-time backends" />
+<img src="assets/banner.svg" width="100%" alt="Shardul Pathak — Full-stack engineer" />
 
-At **Credex**, I'm building a multi-provider LLM gateway on LiteLLM with automatic fallback and low-latency routing. I also lead the technical team at **GeeksforGeeks RBU**, shipping real-time backends, human-gated AI workflows, and fault-tolerant worker pipelines.
+I build multiplayer backends, multi-agent pipelines, and resilient worker systems, and lead the technical team at **GeeksforGeeks RBU**.
 
 <p>
   <a href="https://shardulpathak.tech"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio — shardulpathak.tech" /></a>&nbsp;
