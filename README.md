@@ -1,6 +1,6 @@
-<img src="assets/banner.svg" width="100%" alt="Shardul Pathak — Full-stack engineer" />
+<img src="assets/banner.svg" width="100%" alt="Shardul Pathak — Full-stack developer" />
 
-I build multiplayer backends, multi-agent pipelines, and resilient worker systems, and lead the technical team at **GeeksforGeeks RBU**.
+Full-stack developer focused on clean interfaces, solid APIs, and reliable software.
 
 <p>
   <a href="https://shardulpathak.tech"><img src="assets/link-portfolio.svg" height="34" alt="Portfolio — shardulpathak.tech" /></a>&nbsp;
@@ -19,8 +19,6 @@ I build multiplayer backends, multi-agent pipelines, and resilient worker system
 
 <img src="assets/label-stack.svg" width="100%" alt="Core stack" />
 
-<img src="assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, Python. Web and API: React, Next.js, Node.js, Express, Socket.IO. Data layer: PostgreSQL, MongoDB, Redis, Prisma. Infra and ops: Docker, AWS, Git." />
-
-<img src="assets/footer.svg" width="100%" alt="Shardul Pathak — Nagpur, IN" />
+<img src="assets/stack.svg" width="100%" alt="Languages: C++, TypeScript, JavaScript, Python. Web and API: React, Next.js, Node.js, Express, Socket.IO. Data layer: PostgreSQL, MongoDB, Redis, Prisma. Infra and ops: Docker, AWS, Git." />
 
 <!-- owner: @Shardul-Pathak | last-reviewed: 2026-12-31 | review-triggers: role-change, new-flagship-project, repo-visibility-change -->
