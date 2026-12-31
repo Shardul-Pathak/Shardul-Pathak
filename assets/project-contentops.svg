@@ -1,29 +1,142 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 156" width="800" height="156" role="img" aria-label="ContentOps AI: Six AI agents run the editorial desk, with a human approval gate.">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 168" width="800" height="168" role="img" aria-label="ContentOps AI: Multi-agent editorial pipeline with human approval gates.">
 <defs>
-
-<filter id="grain" x="0" y="0" width="100%" height="100%">
-  <feTurbulence type="fractalNoise" baseFrequency="0.9" numOctaves="2" stitchTiles="stitch" result="n"/>
-  <feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.07 0"/>
-</filter>
-<linearGradient id="bdb" x1="0" y1="0" x2="1" y2="1">
-  <stop offset="0" stop-color="#fff" stop-opacity="0.30"/>
-  <stop offset="0.45" stop-color="#fff" stop-opacity="0.07"/>
-  <stop offset="1" stop-color="#fff" stop-opacity="0.16"/></linearGradient>
-<filter id="b50b" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="46"/></filter>
-<clipPath id="cb"><rect width="800" height="156" rx="24"/></clipPath>
-<linearGradient id="gb" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.08"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<linearGradient id="btnb" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fff" stop-opacity="0.16"/><stop offset="1" stop-color="#fff" stop-opacity="0.03"/></linearGradient>
+  <filter id="grain" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" stitchTiles="stitch" result="n"/><feColorMatrix in="n" type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 0.035 0"/></filter>
+  <clipPath id="card"><rect width="800" height="168" rx="16"/></clipPath>
 </defs>
-<g clip-path="url(#cb)">
-  <rect width="800" height="156" fill="#0f0f12"/>
-  <circle cx="690" cy="30" r="110" fill="#5ce1e6" opacity="0.30" filter="url(#b50b)"/>
-  <rect width="800" height="85.80000000000001" fill="url(#gb)"/>
-  <rect width="800" height="156" filter="url(#grain)"/>
-  <text x="36" y="58" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="27" font-weight="600" fill="#f4f4f8" letter-spacing="-0.6">ContentOps AI</text>
-  <text x="36" y="86" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="15.5" fill="#9a9aa6">Six AI agents run the editorial desk, with a human approval gate.</text>
-  <rect x="36" y="108" width="69" height="26" rx="13" fill="#fff" fill-opacity="0.05" stroke="#fff" stroke-opacity="0.12"/><text x="70.5" y="125.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#b4b4bf">Next.js</text><rect x="113" y="108" width="42" height="26" rx="13" fill="#fff" fill-opacity="0.05" stroke="#fff" stroke-opacity="0.12"/><text x="134.0" y="125.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#b4b4bf">MCP</text><rect x="163" y="108" width="62" height="26" rx="13" fill="#fff" fill-opacity="0.05" stroke="#fff" stroke-opacity="0.12"/><text x="194.0" y="125.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#b4b4bf">Prisma</text><rect x="233" y="108" width="82" height="26" rx="13" fill="#fff" fill-opacity="0.05" stroke="#fff" stroke-opacity="0.12"/><text x="274.0" y="125.5" text-anchor="middle" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI Variable Display','Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif" font-size="12" fill="#b4b4bf">TrueForge</text>
-  <circle cx="738" cy="78" r="25" fill="url(#btnb)" stroke="#fff" stroke-opacity="0.2"/>
-  <path d="M 729 87 L 747 69 M 735 69 L 747 69 L 747 81" fill="none" stroke="#fff" stroke-opacity="0.88" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<g clip-path="url(#card)">
+  <rect width="800" height="168" fill="#0b0b0e"/>
+  <rect width="800" height="168" filter="url(#grain)"/>
+  <path d="M 12 18 L 12 12 L 18 12 M 782 12 L 788 12 L 788 18 M 12 150 L 12 156 L 18 156 M 782 156 L 788 156 L 788 150" fill="none" stroke="#52525e" stroke-width="1" stroke-linecap="square" opacity="0.75"/>
+
+  <!-- Left Content -->
+  <text x="32" y="38" font-family="'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="10.5" font-weight="600" fill="#848491" letter-spacing="1.8">02 · MULTI-AGENT PIPELINE</text>
+  <text x="32" y="69" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="25" font-weight="600" fill="#f4f4f6" letter-spacing="-0.5">ContentOps AI</text>
+  <text x="32" y="96" font-family="-apple-system,BlinkMacSystemFont,'SF Pro Display','Segoe UI',Roboto,Helvetica,Arial,sans-serif" font-size="14.5" font-weight="400" fill="#a1a1ad">Six specialized AI agents run an editorial desk behind a human approval gate.</text>
+  <rect x="32" y="114" width="73" height="26" rx="6" fill="#15151a" stroke="#24242b" stroke-width="1"/><text x="68.5" y="131" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="500" fill="#d4d4dc">Next.js</text>
+  <rect x="113" y="114" width="46" height="26" rx="6" fill="#15151a" stroke="#24242b" stroke-width="1"/><text x="136" y="131" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="500" fill="#d4d4dc">MCP</text>
+  <rect x="167" y="114" width="65" height="26" rx="6" fill="#15151a" stroke="#24242b" stroke-width="1"/><text x="199.5" y="131" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="500" fill="#d4d4dc">Prisma</text>
+  <rect x="240" y="114" width="87" height="26" rx="6" fill="#15151a" stroke="#24242b" stroke-width="1"/><text x="283.5" y="131" text-anchor="middle" font-family="'SF Mono','JetBrains Mono',ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,monospace" font-size="11" font-weight="500" fill="#d4d4dc">TrueForge</text>
+
+  <!-- Right Pixel Art Vignette -->
+  <g shape-rendering="crispEdges">
+    <rect x="550" y="44" width="8" height="2" fill="#e6e6ee"/>
+    <rect x="548" y="46" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="552" y="46" width="2" height="2" fill="#fafafa"/>
+    <rect x="556" y="46" width="2" height="2" fill="#fafafa"/>
+    <rect x="558" y="46" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="548" y="48" width="12" height="2" fill="#e6e6ee"/>
+    <rect x="550" y="50" width="2" height="2" fill="#585866"/>
+    <rect x="556" y="50" width="2" height="2" fill="#585866"/>
+  </g><g shape-rendering="crispEdges">
+    <rect x="570" y="44" width="8" height="2" fill="#e6e6ee"/>
+    <rect x="568" y="46" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="572" y="46" width="2" height="2" fill="#fafafa"/>
+    <rect x="576" y="46" width="2" height="2" fill="#fafafa"/>
+    <rect x="578" y="46" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="568" y="48" width="12" height="2" fill="#e6e6ee"/>
+    <rect x="570" y="50" width="2" height="2" fill="#585866"/>
+    <rect x="576" y="50" width="2" height="2" fill="#585866"/>
+  </g><g shape-rendering="crispEdges">
+    <rect x="550" y="72" width="8" height="2" fill="#e6e6ee"/>
+    <rect x="548" y="74" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="552" y="74" width="2" height="2" fill="#fafafa"/>
+    <rect x="556" y="74" width="2" height="2" fill="#fafafa"/>
+    <rect x="558" y="74" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="548" y="76" width="12" height="2" fill="#e6e6ee"/>
+    <rect x="550" y="78" width="2" height="2" fill="#585866"/>
+    <rect x="556" y="78" width="2" height="2" fill="#585866"/>
+  </g><g shape-rendering="crispEdges">
+    <rect x="570" y="72" width="8" height="2" fill="#e6e6ee"/>
+    <rect x="568" y="74" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="572" y="74" width="2" height="2" fill="#fafafa"/>
+    <rect x="576" y="74" width="2" height="2" fill="#fafafa"/>
+    <rect x="578" y="74" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="568" y="76" width="12" height="2" fill="#e6e6ee"/>
+    <rect x="570" y="78" width="2" height="2" fill="#585866"/>
+    <rect x="576" y="78" width="2" height="2" fill="#585866"/>
+  </g><g shape-rendering="crispEdges">
+    <rect x="550" y="100" width="8" height="2" fill="#e6e6ee"/>
+    <rect x="548" y="102" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="552" y="102" width="2" height="2" fill="#fafafa"/>
+    <rect x="556" y="102" width="2" height="2" fill="#fafafa"/>
+    <rect x="558" y="102" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="548" y="104" width="12" height="2" fill="#e6e6ee"/>
+    <rect x="550" y="106" width="2" height="2" fill="#585866"/>
+    <rect x="556" y="106" width="2" height="2" fill="#585866"/>
+  </g><g shape-rendering="crispEdges">
+    <rect x="570" y="100" width="8" height="2" fill="#e6e6ee"/>
+    <rect x="568" y="102" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="572" y="102" width="2" height="2" fill="#fafafa"/>
+    <rect x="576" y="102" width="2" height="2" fill="#fafafa"/>
+    <rect x="578" y="102" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="568" y="104" width="12" height="2" fill="#e6e6ee"/>
+    <rect x="570" y="106" width="2" height="2" fill="#585866"/>
+    <rect x="576" y="106" width="2" height="2" fill="#585866"/>
+  </g><g shape-rendering="crispEdges"><rect x="584" y="47" width="14" height="2" fill="#585866"/><rect x="584" y="75" width="30" height="2" fill="#9e9eab"/><rect x="584" y="103" width="14" height="2" fill="#585866"/><rect x="596" y="47" width="2" height="58" fill="#585866"/></g><g shape-rendering="crispEdges"><rect x="625" y="36" width="2" height="4" fill="#2d2d37"/><rect x="625" y="44" width="2" height="4" fill="#2d2d37"/><rect x="625" y="52" width="2" height="4" fill="#2d2d37"/><rect x="625" y="60" width="2" height="4" fill="#2d2d37"/><rect x="625" y="68" width="2" height="4" fill="#2d2d37"/><rect x="625" y="76" width="2" height="4" fill="#2d2d37"/><rect x="625" y="84" width="2" height="4" fill="#2d2d37"/><rect x="625" y="92" width="2" height="4" fill="#2d2d37"/><rect x="625" y="100" width="2" height="4" fill="#2d2d37"/><rect x="625" y="108" width="2" height="4" fill="#2d2d37"/><rect x="625" y="116" width="2" height="4" fill="#2d2d37"/><rect x="625" y="124" width="2" height="4" fill="#2d2d37"/></g><rect x="639" y="75" width="16" height="2" fill="#e6e6ee" shape-rendering="crispEdges"/><g shape-rendering="crispEdges">
+    <rect x="615" y="65" width="22" height="2" fill="#e6e6ee"/>
+    <rect x="615" y="67" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="635" y="67" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="615" y="69" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="631" y="69" width="2" height="2" fill="#fafafa"/>
+    <rect x="635" y="69" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="615" y="71" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="629" y="71" width="4" height="2" fill="#fafafa"/>
+    <rect x="635" y="71" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="615" y="73" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="621" y="73" width="2" height="2" fill="#fafafa"/>
+    <rect x="627" y="73" width="4" height="2" fill="#fafafa"/>
+    <rect x="635" y="73" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="615" y="75" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="621" y="75" width="8" height="2" fill="#fafafa"/>
+    <rect x="635" y="75" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="615" y="77" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="623" y="77" width="4" height="2" fill="#fafafa"/>
+    <rect x="635" y="77" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="617" y="79" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="633" y="79" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="619" y="81" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="631" y="81" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="621" y="83" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="629" y="83" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="623" y="85" width="6" height="2" fill="#e6e6ee"/>
+  </g><g shape-rendering="crispEdges">
+    <rect x="658" y="65" width="16" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="67" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="672" y="67" width="4" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="69" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="662" y="69" width="8" height="2" fill="#fafafa"/>
+    <rect x="674" y="69" width="4" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="71" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="676" y="71" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="73" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="662" y="73" width="12" height="2" fill="#9e9eab"/>
+    <rect x="676" y="73" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="75" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="676" y="75" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="77" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="662" y="77" width="12" height="2" fill="#9e9eab"/>
+    <rect x="676" y="77" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="79" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="676" y="79" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="81" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="662" y="81" width="12" height="2" fill="#585866"/>
+    <rect x="676" y="81" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="83" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="676" y="83" width="2" height="2" fill="#e6e6ee"/>
+    <rect x="658" y="85" width="20" height="2" fill="#e6e6ee"/>
+  </g><rect x="645" y="74" width="4" height="4" fill="#fafafa" shape-rendering="crispEdges"><animate attributeName="x" values="596;646;654" dur="2.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;1;0" dur="2.6s" repeatCount="indefinite"/></rect>
+
+  <!-- Action Arrow Tile -->
+  <rect x="734" y="66" width="36" height="36" rx="9" fill="#121216" stroke="#32323b" stroke-width="1"/>
+  <g shape-rendering="crispEdges">
+    <rect x="749" y="79" width="8" height="2" fill="#d4d4dc"/>
+    <rect x="753" y="81" width="4" height="2" fill="#d4d4dc"/>
+    <rect x="751" y="83" width="2" height="2" fill="#d4d4dc"/>
+    <rect x="755" y="83" width="2" height="2" fill="#d4d4dc"/>
+    <rect x="749" y="85" width="2" height="2" fill="#d4d4dc"/>
+    <rect x="755" y="85" width="2" height="2" fill="#d4d4dc"/>
+    <rect x="747" y="87" width="2" height="2" fill="#d4d4dc"/>
+  </g>
 </g>
-<rect x="0.75" y="0.75" width="798.5" height="154.5" rx="23.5" fill="none" stroke="url(#bdb)" stroke-width="1.5"/>
+<rect x="0.5" y="0.5" width="799" height="167" rx="15.5" fill="none" stroke="#24242b" stroke-width="1"/>
 </svg>
